@@ -30,7 +30,7 @@
       {{-- <img src="https://tu-dominio.com/img/logo.svg" alt="Logo" style="width:180px; filter:drop-shadow(1px 1px 2px #f4ebeb); margin-bottom:10px;"> --}}
       <h2 style="margin:0; font-weight:600;">Tu periodo de prueba está por finalizar</h2>
     </div>
-
+ 
     <!-- CONTENIDO -->
     <div style="padding:15px; text-align:center; color:#333;">
       <h1 style="
